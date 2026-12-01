@@ -50,7 +50,7 @@ export const products: Product[] = [
     sizes: ["S", "M", "L", "XL"],
     stock: 42,
     description:
-      "Cream boxy jersey with the YOUR BRAND YACONSA graphic. Soft heavyweight cotton with a structured drop shoulder.",
+      "Cream boxy jersey with the A.L.O.N.E YACONSA graphic. Soft heavyweight cotton with a structured drop shoulder.",
     createdAt: 4,
     sold: 640,
   },
@@ -64,7 +64,7 @@ export const products: Product[] = [
     sizes: ["S", "M", "L", "XL", "2XL"],
     stock: 9,
     description:
-      "Green polo with contrast white collar and YOUR BRAND shoulder tape. A relaxed cut with clean finishing.",
+      "Green polo with contrast white collar and A.L.O.N.E shoulder tape. A relaxed cut with clean finishing.",
     createdAt: 3,
     sold: 180,
   },
@@ -108,7 +108,7 @@ export const products: Product[] = [
     sizes: ["S", "M", "L", "XL", "2XL"],
     stock: 33,
     description:
-      "Green polo with the YOUR BRAND shoulder tape, photographed on the street. Built for everyday wear.",
+      "Green polo with the A.L.O.N.E shoulder tape, photographed on the street. Built for everyday wear.",
     createdAt: 6,
     sold: 95,
   },
@@ -135,7 +135,7 @@ export const products: Product[] = [
     images: [blackLongsleeveBack.url, logoCap.url],
     sizes: ["One Size"],
     stock: 0,
-    description: "White bucket hat with YOUR BRAND vertical branding. Lightweight cotton with a structured brim.",
+    description: "White bucket hat with A.L.O.N.E vertical branding. Lightweight cotton with a structured brim.",
     createdAt: 1,
     sold: 260,
   },

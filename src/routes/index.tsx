@@ -1,7 +1,8 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { ArrowRight } from "lucide-react";
-const coverHero = { url: "" };
+import heroImage from "@/assets/hero-alone.jpg";
+const coverHero = { url: heroImage };
 const storeEditorial = { url: "" };
 import { products, categories, formatPrice } from "@/data/products";
 import { ProductCard } from "@/components/site/ProductCard";
@@ -10,13 +11,13 @@ import { Reveal } from "@/components/site/Reveal";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Your Brand Clothing — Premium South African Streetwear" },
+      { title: "A.L.O.N.E Clothing — Premium South African Streetwear" },
       {
         name: "description",
         content:
           "Designed for those who move different. Heavyweight hoodies, boxy tees and utility bottoms, made in your city and delivered nationwide.",
       },
-      { property: "og:title", content: "Your Brand Clothing — Designed For Those Who Move Different" },
+      { property: "og:title", content: "A.L.O.N.E Clothing — Designed For Those Who Move Different" },
       {
         property: "og:description",
         content: "Premium South African streetwear built with quality, confidence and individuality.",
@@ -44,7 +45,7 @@ function Home() {
       <section className="relative h-dvh min-h-[620px] overflow-hidden bg-black">
         <img
           src={coverHero.url}
-          alt="Model wearing an Your Brand black-and-white striped polo and black cap"
+          alt="Model wearing an A.L.O.N.E white tee and green cargo shorts"
           width={1600}
           height={1920}
           className="absolute inset-0 h-[118%] w-full object-cover object-center opacity-90 will-change-transform"
@@ -56,7 +57,7 @@ function Home() {
             className="text-[11px] uppercase tracking-[0.3em] text-white/70"
             style={{ animation: "reveal-up 900ms var(--ease-lux) 120ms both" }}
           >
-            your city · Est. Your Brand
+            your city · Est. A.L.O.N.E
           </p>
           <h1
             className="display-xl mt-6 max-w-[16ch] text-[clamp(2.6rem,9vw,7.5rem)] text-white"
@@ -140,7 +141,7 @@ function Home() {
           <div className="relative overflow-hidden rounded-3xl">
             <img
               src={storeEditorial.url}
-              alt="Two models in Your Brand monochrome essentials in front of the store"
+              alt="Two models in A.L.O.N.E monochrome essentials in front of the store"
               loading="lazy"
               width={1408}
               height={1008}
@@ -153,7 +154,7 @@ function Home() {
                 Monochrome Essentials
               </h2>
               <p className="max-w-sm text-sm text-white/75">
-                Nine pieces. Two colours. Cut heavy, finished clean — the foundation of the Your Brand wardrobe.
+                Nine pieces. Two colours. Cut heavy, finished clean — the foundation of the A.L.O.N.E wardrobe.
               </p>
               <div>
                 <Link
@@ -211,7 +212,7 @@ function Home() {
       </Section>
 
       {/* INSTAGRAM */}
-      <Section eyebrow="@yourbrand" title="Instagram">
+      <Section eyebrow="@a.l.o.n.e_clothing19" title="Instagram">
         <div className="grid grid-cols-2 gap-3 md:grid-cols-4 lg:grid-cols-6">
           {products.slice(0, 6).map((p, i) => (
             <Reveal key={p.id} delay={i * 60}>

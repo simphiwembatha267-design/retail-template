@@ -16,6 +16,6 @@ export default defineConfig({
     // skipped because a static host runs no server. Leave unset for normal
     // Lovable hosting (SSR on Cloudflare) — untouched.
     spa: process.env.GH_PAGES === "true" ? { enabled: true } : undefined,
-    nitro: process.env.GH_PAGES === "true" ? false : undefined,
   },
+  nitro: process.env.GH_PAGES === "true" ? false : undefined,
 });

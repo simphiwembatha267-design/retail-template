@@ -8,13 +8,13 @@ import { Reveal } from "@/components/site/Reveal";
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
-      { title: "Contact & Store — Your Brand Clothing, City Centre" },
+      { title: "Contact & Store — A.L.O.N.E Clothing, City Centre" },
       {
         name: "description",
         content:
-          "Visit Your Brand at 123 Main Street, City Centre. WhatsApp +00 000 000 0000. Nationwide delivery.",
+          "Visit A.L.O.N.E at 123 Main Street, City Centre. WhatsApp +00 000 000 0000. Nationwide delivery.",
       },
-      { property: "og:title", content: "Contact Your Brand Clothing" },
+      { property: "og:title", content: "Contact A.L.O.N.E Clothing" },
       { property: "og:description", content: "City Centre storefront, WhatsApp support and nationwide delivery." },
     ],
   }),
@@ -128,7 +128,7 @@ function Contact() {
 
       <Reveal className="mt-16">
         <iframe
-          title="Your Brand store location on Main Street, City Centre"
+          title="A.L.O.N.E store location on Main Street, City Centre"
           src="https://www.google.com/maps?q=320%20West%20Street%2C%20your city%20CBD&output=embed"
           loading="lazy"
           className="h-[420px] w-full rounded-3xl border border-border grayscale"

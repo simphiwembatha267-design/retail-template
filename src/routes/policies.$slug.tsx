@@ -35,7 +35,7 @@ const content: Record<string, { title: string; body: string[] }> = {
       "By placing an order you confirm the details supplied are accurate and complete.",
       "Prices are shown in South African Rand and include VAT where applicable.",
       "Product colours may vary slightly between screens and garment dye batches.",
-      "Your Brand reserves the right to cancel and refund an order where stock is unavailable.",
+      "A.L.O.N.E reserves the right to cancel and refund an order where stock is unavailable.",
     ],
   },
 };
@@ -44,13 +44,13 @@ export const Route = createFileRoute("/policies/$slug")({
   loader: ({ params }) => content[params.slug] ?? content["terms"]!,
   head: ({ loaderData }) => ({
     meta: [
-      { title: `${loaderData?.title ?? "Policies"} — Your Brand Clothing` },
+      { title: `${loaderData?.title ?? "Policies"} — A.L.O.N.E Clothing` },
       {
         name: "description",
-        content: loaderData?.body?.[0] ?? "Your Brand Clothing customer policies.",
+        content: loaderData?.body?.[0] ?? "A.L.O.N.E Clothing customer policies.",
       },
-      { property: "og:title", content: `${loaderData?.title ?? "Policies"} — Your Brand Clothing` },
-      { property: "og:description", content: loaderData?.body?.[0] ?? "Your Brand policies." },
+      { property: "og:title", content: `${loaderData?.title ?? "Policies"} — A.L.O.N.E Clothing` },
+      { property: "og:description", content: loaderData?.body?.[0] ?? "A.L.O.N.E policies." },
     ],
   }),
   component: Policy,

@@ -26,13 +26,13 @@ export const Route = createFileRoute("/shop")({
   }),
   head: () => ({
     meta: [
-      { title: "Shop All — Your Brand Clothing" },
+      { title: "Shop All — A.L.O.N.E Clothing" },
       {
         name: "description",
         content:
-          "Browse every Your Brand piece: heavyweight hoodies, boxy tees, utility bottoms and headwear. Filter by size, price and availability.",
+          "Browse every A.L.O.N.E piece: heavyweight hoodies, boxy tees, utility bottoms and headwear. Filter by size, price and availability.",
       },
-      { property: "og:title", content: "Shop All — Your Brand Clothing" },
+      { property: "og:title", content: "Shop All — A.L.O.N.E Clothing" },
       { property: "og:description", content: "Premium your city-made streetwear, delivered nationwide." },
     ],
   }),

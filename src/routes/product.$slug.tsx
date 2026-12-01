@@ -15,10 +15,10 @@ export const Route = createFileRoute("/product/$slug")({
   },
   head: ({ loaderData }) => ({
     meta: [
-      { title: `${loaderData?.name ?? "Product"} — Your Brand Clothing` },
-      { name: "description", content: loaderData?.description ?? "Your Brand Clothing" },
-      { property: "og:title", content: `${loaderData?.name ?? "Product"} — Your Brand` },
-      { property: "og:description", content: loaderData?.description ?? "Your Brand Clothing" },
+      { title: `${loaderData?.name ?? "Product"} — A.L.O.N.E Clothing` },
+      { name: "description", content: loaderData?.description ?? "A.L.O.N.E Clothing" },
+      { property: "og:title", content: `${loaderData?.name ?? "Product"} — A.L.O.N.E` },
+      { property: "og:description", content: loaderData?.description ?? "A.L.O.N.E Clothing" },
     ],
   }),
   component: ProductPage,

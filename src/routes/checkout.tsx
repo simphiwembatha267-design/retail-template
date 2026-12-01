@@ -8,9 +8,9 @@ import { cn } from "@/lib/utils";
 export const Route = createFileRoute("/checkout")({
   head: () => ({
     meta: [
-      { title: "Checkout — Your Brand Clothing" },
-      { name: "description", content: "Secure Your Brand checkout with nationwide delivery across South Africa." },
-      { property: "og:title", content: "Checkout — Your Brand Clothing" },
+      { title: "Checkout — A.L.O.N.E Clothing" },
+      { name: "description", content: "Secure A.L.O.N.E checkout with nationwide delivery across South Africa." },
+      { property: "og:title", content: "Checkout — A.L.O.N.E Clothing" },
       { property: "og:description", content: "Secure checkout, nationwide delivery." },
     ],
   }),

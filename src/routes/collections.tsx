@@ -7,13 +7,13 @@ import { Reveal } from "@/components/site/Reveal";
 export const Route = createFileRoute("/collections")({
   head: () => ({
     meta: [
-      { title: "Collections — Your Brand Clothing" },
+      { title: "Collections — A.L.O.N.E Clothing" },
       {
         name: "description",
         content:
-          "Explore Your Brand collections: Monochrome Essentials, Main Street Utility and Off-Season Fleece. Limited runs made in your city.",
+          "Explore A.L.O.N.E collections: Monochrome Essentials, Main Street Utility and Off-Season Fleece. Limited runs made in your city.",
       },
-      { property: "og:title", content: "Collections — Your Brand Clothing" },
+      { property: "og:title", content: "Collections — A.L.O.N.E Clothing" },
       { property: "og:description", content: "Limited-run streetwear collections made in your city." },
     ],
   }),
@@ -25,7 +25,7 @@ const collections = [
     name: "Monochrome Essentials",
     count: "9 pieces",
     img: storeEditorial.url,
-    copy: "Two colours, zero noise. The foundation layer of the Your Brand wardrobe.",
+    copy: "Two colours, zero noise. The foundation layer of the A.L.O.N.E wardrobe.",
   },
   {
     name: "Main Street Utility",
