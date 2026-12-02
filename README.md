@@ -1,4 +1,4 @@
-# RETAIL TEMPLATE
+ # RETAIL TEMPLATE
 
 Create a world-class, premium e-commerce website for **AnadaOne Clothing**. This should NOT resemble a typical AI-generated website. Design it as if it was handcrafted by an elite UI/UX designer and senior software engineer. Draw inspiration from luxury fashion brands such as Fear of God, Aimé Leon Dore, Represent, Nike, and Zara while maintaining a unique identity.
 
