@@ -1,7 +1,7 @@
 import heavyTalk from "@/assets/Heavy-Talk.jpg";
-import youVsYouFront from "@/assets/YOUVSYOU-front(black).png";
+import youVsYouFront from "@/assets/YOUVSYOU-front-back(black).png";
 import youVsYouBack from "@/assets/YOUVSYOU-back(black).png";
-import youVsYouBoth from "@/assets/YOUVSYOU-front-back(black).png";
+import youVsYouBoth from "@/assets/YOUVSYOU-back(black).png";
 const coverHero = { url: "" };
 const creamJersey = { url: "" };
 const blackLongsleeveFront = { url: "" };
