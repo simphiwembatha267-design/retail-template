@@ -63,7 +63,7 @@ function Home() {
             className="display-xl mt-6 max-w-[16ch] text-[clamp(2.6rem,9vw,7.5rem)] text-white"
             style={{ animation: "reveal-up 1100ms var(--ease-lux) 220ms both" }}
           >
-            Designed for those who move different.
+            A life of needle efforts.
           </h1>
           <p
             className="mt-7 max-w-md text-sm leading-relaxed text-white/75 sm:text-base"
