@@ -1,4 +1,5 @@
 import heavyTalk from "@/assets/Heavy-Talk.jpg";
+import YOUVSYOU from "@/assets/YOUVSYOU-front-back(black).png";
 const coverHero = { url: "" };
 const creamJersey = { url: "" };
 const blackLongsleeveFront = { url: "" };
