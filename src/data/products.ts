@@ -1,3 +1,4 @@
+import heavyTalk from "@/assets/Heavy-Talk.jpg";
 const coverHero = { url: "" };
 const creamJersey = { url: "" };
 const blackLongsleeveFront = { url: "" };
@@ -39,21 +40,22 @@ export const products: Product[] = [
     createdAt: 5,
     sold: 210,
   },
-  {
+    {
     id: "2",
     slug: "core-boxy-tee",
-    name: "Core Boxy Tee",
+    name: "Core Boxy Tee", // or change to your product name
     price: 490,
     category: "Tees",
-    images: [creamJersey.url, storeEditorial.url],
+    images: [heavyTalk],
     badge: "Best Seller",
     sizes: ["S", "M", "L", "XL"],
     stock: 42,
     description:
-      "Cream boxy jersey with the A.L.O.N.E YACONSA graphic. Soft heavyweight cotton with a structured drop shoulder.",
+      "Structured heavyweight cotton tee with a clean boxy fit.",
     createdAt: 4,
     sold: 640,
   },
+
   {
     id: "3",
     slug: "green-polo",
