@@ -1,11 +1,15 @@
 import heavyTalk from "@/assets/Heavy-Talk.jpg";
-import youVsYouFront from "@/assets/YOUVSYOU-front-back(black).png";
-import youVsYouBack from "@/assets/YOUVSYOU-front(black).png";
-import youVsYouBoth from "@/assets/YOUVSYOU-back(black).png";
-"@/assets/Heavy-Talk.jpg";
-import youVsYouFront from "@/assets/YOUVSYOU-front-back(white).png";
-import youVsYouBack from "@/assets/YOUVSYOU-front(white).png";
-import youVsYouBoth from "@/assets/YOUVSYOU-back(white).png";
+
+// Black Tee Assets
+import youVsYouBlackFront from "@/assets/YOUVSYOU-front(black).png";
+import youVsYouBlackBack from "@/assets/YOUVSYOU-back(black).png";
+import youVsYouBlackBoth from "@/assets/YOUVSYOU-front-back(black).png";
+
+// White Tee Assets
+import youVsYouWhiteFront from "@/assets/YOUVSYOU-front(white).png";
+import youVsYouWhiteBack from "@/assets/YOUVSYOU-back(white).png";
+import youVsYouWhiteBoth from "@/assets/YOUVSYOU-front-back(white).png";
+
 const coverHero = { url: "" };
 const creamJersey = { url: "" };
 const blackLongsleeveFront = { url: "" };
@@ -32,18 +36,33 @@ export type Product = {
 };
 
 export const products: Product[] = [
-{
+  {
     id: "1",
-    slug: "you-vs-you-tee",
-    name: "YOU VS YOU Heavyweight Tee",
+    slug: "you-vs-you-tee-white",
+    name: "YOU VS YOU Heavyweight Tee - White",
     price: 490,
     category: "Tees",
-    images: [YOUVSYOU-front(white), [YOUVSYOU-back(white), YOUVSYOUBoth],
+    images: [youVsYouWhiteFront, youVsYouWhiteBack, youVsYouWhiteBoth],
+    badge: "New",
+    sizes: ["S", "M", "L", "XL"],
+    stock: 42,
+    description:
+      "Structured heavyweight cotton tee featuring front and back graphic prints with a clean boxy fit in white.",
+    createdAt: 5,
+    sold: 120,
+  },
+  {
+    id: "2",
+    slug: "you-vs-you-tee-black",
+    name: "YOU VS YOU Heavyweight Tee - Black",
+    price: 490,
+    category: "Tees",
+    images: [youVsYouBlackFront, youVsYouBlackBack, youVsYouBlackBoth],
     badge: "Best Seller",
     sizes: ["S", "M", "L", "XL"],
     stock: 42,
     description:
-      "Structured heavyweight cotton tee featuring front and back graphic prints with a clean boxy fit.",
+      "Structured heavyweight cotton tee featuring front and back graphic prints with a clean boxy fit in black.",
     createdAt: 4,
     sold: 640,
   },
