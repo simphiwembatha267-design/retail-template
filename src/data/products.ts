@@ -1,6 +1,6 @@
 import heavyTalk from "@/assets/Heavy-Talk.jpg";
 import youVsYouFront from "@/assets/YOUVSYOU-front-back(black).png";
-import youVsYouBack from "@/assets/YOUVSYOU-back(black).png";
+import youVsYouBack from "@/assets/YOUVSYOU-front(black).png";
 import youVsYouBoth from "@/assets/YOUVSYOU-back(black).png";
 const coverHero = { url: "" };
 const creamJersey = { url: "" };
@@ -34,7 +34,7 @@ export const products: Product[] = [
     name: "YOU VS YOU Heavyweight Tee",
     price: 490,
     category: "Tees",
-    images: [youVsYouBoth, youVsYouBack, youVsYouFront],
+    images: [youVsYouFront, youVsYouBack, youVsYouBoth],
     badge: "Best Seller",
     sizes: ["S", "M", "L", "XL"],
     stock: 42,
