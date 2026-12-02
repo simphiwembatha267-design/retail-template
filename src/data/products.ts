@@ -10,9 +10,11 @@ import youVsYouWhiteFront from "@/assets/YOUVSYOU-front(white).png";
 import youVsYouWhiteBack from "@/assets/YOUVSYOU-back(white).png";
 import youVsYouWhiteBoth from "@/assets/YOUVSYOU-front-back(white).png";
 
+// Reflections Tee Assets
 import reflectionsWhiteFront from "@/assets/Reflections-front(white).png";
-import youVsYouWhiteBack from "@/assets/Reflections-back(white).png";
-import youVsYouWhiteBoth from "@/assets/Reflections-front-back(white).png";
+import reflectionsWhiteBack from "@/assets/Reflections-back(white).png";
+import reflectionsWhiteBoth from "@/assets/Reflections-front-back(white).png";
+
 
 
 const coverHero = { url: "" };
@@ -87,13 +89,13 @@ export const products: Product[] = [
     sold: 640,
   },
 
-  {
+   {
     id: "3",
-    slug: "Refleftions-tee-white",
+    slug: "reflections-tee-white",
     name: "Reflections Heavyweight Tee - White",
     price: 490,
     category: "Tees",
-    images: [RefleftionsWhiteFront, ReflectionsWhiteBack, ReflectionsWhiteBoth],
+    images: [reflectionsWhiteFront, reflectionsWhiteBack, reflectionsWhiteBoth],
     badge: "New",
     sizes: ["S", "M", "L", "XL"],
     stock: 42,
@@ -101,7 +103,7 @@ export const products: Product[] = [
       "Structured heavyweight cotton tee featuring front and back graphic prints with a clean boxy fit in white.",
     createdAt: 5,
     sold: 120,
-  }, 
+  },
   {
     id: "4",
     slug: "monogram-cap",
