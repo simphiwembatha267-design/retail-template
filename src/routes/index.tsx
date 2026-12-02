@@ -162,31 +162,6 @@ function Home() {
         </div>
       </Section>
 
-      {/* NEWSLETTER BAND */}
-      <section className="mx-auto max-w-[1600px] px-5 pb-24 md:px-10">
-        <Reveal>
-          <div className="rounded-3xl bg-primary px-8 py-20 text-center text-primary-foreground md:px-16">
-            <p className="text-[11px] uppercase tracking-[0.3em] opacity-60">Members first</p>
-            <h2 className="display-xl mx-auto mt-6 max-w-[16ch] text-[clamp(1.9rem,5vw,4rem)]">
-              Early access to every drop
-            </h2>
-            <p className="mx-auto mt-5 max-w-md text-sm opacity-70">
-              Restocks, private sales and the pieces that never reach the rail. Sent rarely, worth
-              opening.
-            </p>
-            <Link
-              to="/shop"
-              className="mt-10 inline-flex h-14 items-center rounded-full bg-background px-9 text-[11px] uppercase tracking-[0.22em] text-foreground"
-            >
-              Shop the collection · from {formatPrice(320)}
-            </Link>
-          </div>
-        </Reveal>
-      </section>
-    </>
-  );
-}
-
 function Section({
   eyebrow,
   title,
