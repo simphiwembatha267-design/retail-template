@@ -110,7 +110,7 @@ export function Footer() {
             </button>
           </form>
           <div className="flex items-center gap-5">
-            <a href="https://instagram.com/a.l.o.n.e_clothing19" aria-label="Instagram" className="grid h-11 w-11 place-items-center rounded-full border border-border">
+            <a href="https://instagram.com/a.l.o.n.e_clothing.19" aria-label="Instagram" className="grid h-11 w-11 place-items-center rounded-full border border-border">
               <Instagram className="h-4 w-4" strokeWidth={1.5} />
             </a>
             <a href={WHATSAPP_LINK} className="text-[11px] uppercase tracking-[0.2em] link-underline">
