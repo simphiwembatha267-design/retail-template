@@ -188,5 +188,5 @@ export const formatPrice = (v: number) =>
     maximumFractionDigits: 0,
   }).format(v);
 
-export const WHATSAPP = "+00 000 000 0000";
-export const WHATSAPP_LINK = "https://wa.me/0000000000";
+export const WHATSAPP = "067 807 2044";
+export const WHATSAPP_LINK = "https://wa.me/0678072044";
