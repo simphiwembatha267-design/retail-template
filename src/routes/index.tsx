@@ -15,7 +15,7 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "Designed for those who move different. Heavyweight hoodies, boxy tees and utility bottoms, made in your city and delivered nationwide.",
+          "A life of needle efforts. Heavyweight hoodies, boxy tees and utility bottoms, made in your city and delivered nationwide.",
       },
       { property: "og:title", content: "A.L.O.N.E Clothing — Designed For Those Who Move Different" },
       {
