@@ -68,21 +68,6 @@ export const products: Product[] = [
   },
     {
     id: "2",
-    slug: "you-vs-you-tee",
-    name: "YOU VS YOU Heavyweight Tee",
-    price: 490,
-    category: "Tees",
-    images: [youVsYouFront, youVsYouBack, youVsYouBoth],
-    badge: "Best Seller",
-    sizes: ["S", "M", "L", "XL"],
-    stock: 42,
-    description:
-      "Structured heavyweight cotton tee featuring front and back graphic prints with a clean boxy fit.",
-    createdAt: 4,
-    sold: 640,
-  },
-    {
-    id: "2",
     slug: "core-boxy-tee",
     name: "Core Boxy Tee", // or change to your product name
     price: 490,
