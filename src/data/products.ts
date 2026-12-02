@@ -2,6 +2,10 @@ import heavyTalk from "@/assets/Heavy-Talk.jpg";
 import youVsYouFront from "@/assets/YOUVSYOU-front-back(black).png";
 import youVsYouBack from "@/assets/YOUVSYOU-front(black).png";
 import youVsYouBoth from "@/assets/YOUVSYOU-back(black).png";
+"@/assets/Heavy-Talk.jpg";
+import youVsYouFront from "@/assets/YOUVSYOU-front-back(white).png";
+import youVsYouBack from "@/assets/YOUVSYOU-front(white).png";
+import youVsYouBoth from "@/assets/YOUVSYOU-back(white).png";
 const coverHero = { url: "" };
 const creamJersey = { url: "" };
 const blackLongsleeveFront = { url: "" };
@@ -28,6 +32,21 @@ export type Product = {
 };
 
 export const products: Product[] = [
+{
+    id: "1",
+    slug: "you-vs-you-tee",
+    name: "YOU VS YOU Heavyweight Tee",
+    price: 490,
+    category: "Tees",
+    images: [youVsYouFront, youVsYouBack, youVsYouBoth],
+    badge: "Best Seller",
+    sizes: ["S", "M", "L", "XL"],
+    stock: 42,
+    description:
+      "Structured heavyweight cotton tee featuring front and back graphic prints with a clean boxy fit.",
+    createdAt: 4,
+    sold: 640,
+  },
     {
     id: "2",
     slug: "you-vs-you-tee",
