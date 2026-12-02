@@ -146,7 +146,7 @@ function Home() {
       </Section>
 
       {/* INSTAGRAM */}
-      <Section eyebrow="@a.l.o.n.e_clothing19" title="Instagram">
+      <Section eyebrow="@a.l.o.n.e_clothing.19" title="Instagram">
         <div className="grid grid-cols-2 gap-3 md:grid-cols-4 lg:grid-cols-6">
           {products.slice(0, 6).map((p, i) => (
             <Reveal key={p.id} delay={i * 60}>
