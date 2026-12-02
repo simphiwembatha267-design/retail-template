@@ -27,19 +27,19 @@ export type Product = {
 
 export const products: Product[] = [
   {
-    id: "1",
-    slug: "atelier-tracksuit",
-    name: "Atelier Tracksuit",
-    price: 1290,
-    category: "Tracksuits",
-    images: [blackTracksuit.url, storeEditorial.url],
-    badge: "New",
-    sizes: ["S", "M", "L", "XL", "2XL"],
-    stock: 14,
+    id: "2",
+    slug: "core-boxy-tee",
+    name: "Core Boxy Tee", // or change to your product name
+    price: 490,
+    category: "Tees",
+    images: [YOUVSYOU],
+    badge: "Best Seller",
+    sizes: ["S", "M", "L", "XL"],
+    stock: 42,
     description:
-      "Black zip-up tracksuit with the encircled A monogram and contrast white stripes. Made for movement, finished clean.",
-    createdAt: 5,
-    sold: 210,
+      "Structured heavyweight cotton tee with a clean boxy fit.",
+    createdAt: 4,
+    sold: 640,
   },
     {
     id: "2",
