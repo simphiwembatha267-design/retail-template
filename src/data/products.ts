@@ -34,7 +34,7 @@ export const products: Product[] = [
     name: "YOU VS YOU Heavyweight Tee",
     price: 490,
     category: "Tees",
-    images: [youVsYouFront, youVsYouBack, youVsYouBoth],
+    images: [youVsYouBoth, youVsYouBack, youVsYouFront],
     badge: "Best Seller",
     sizes: ["S", "M", "L", "XL"],
     stock: 42,
