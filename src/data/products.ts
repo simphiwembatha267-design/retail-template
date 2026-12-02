@@ -10,6 +10,11 @@ import youVsYouWhiteFront from "@/assets/YOUVSYOU-front(white).png";
 import youVsYouWhiteBack from "@/assets/YOUVSYOU-back(white).png";
 import youVsYouWhiteBoth from "@/assets/YOUVSYOU-front-back(white).png";
 
+import reflectionsWhiteFront from "@/assets/Reflections-front(white).png";
+import youVsYouWhiteBack from "@/assets/Reflections-back(white).png";
+import youVsYouWhiteBoth from "@/assets/Reflections-front-back(white).png";
+
+
 const coverHero = { url: "" };
 const creamJersey = { url: "" };
 const blackLongsleeveFront = { url: "" };
@@ -36,7 +41,7 @@ export type Product = {
 };
 
 export const products: Product[] = [
-  {
+{
     id: "1",
     slug: "you-vs-you-tee-white",
     name: "YOU VS YOU Heavyweight Tee - White",
@@ -84,18 +89,19 @@ export const products: Product[] = [
 
   {
     id: "3",
-    slug: "green-polo",
-    name: "Green Polo",
-    price: 550,
-    category: "Polos",
-    images: [greenPoloFront.url, greenPoloStreet.url],
-    sizes: ["S", "M", "L", "XL", "2XL"],
-    stock: 9,
+    slug: "Refleftions-tee-white",
+    name: "Reflections Heavyweight Tee - White",
+    price: 490,
+    category: "Tees",
+    images: [RefleftionsWhiteFront, ReflectionsWhiteBack, ReflectionsWhiteBoth],
+    badge: "New",
+    sizes: ["S", "M", "L", "XL"],
+    stock: 42,
     description:
-      "Green polo with contrast white collar and A.L.O.N.E shoulder tape. A relaxed cut with clean finishing.",
-    createdAt: 3,
-    sold: 180,
-  },
+      "Structured heavyweight cotton tee featuring front and back graphic prints with a clean boxy fit in white.",
+    createdAt: 5,
+    sold: 120,
+  }, 
   {
     id: "4",
     slug: "monogram-cap",
