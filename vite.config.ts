@@ -6,7 +6,18 @@
 // You can pass additional config via defineConfig({ vite: { ... }, etc... }) if needed.
 import { defineConfig } from "@lovable.dev/vite-tanstack-config";
 
+const isGitHubPagesBuild = process.env["GH_PAGES"] === "true";
+const repositoryName = process.env["GITHUB_REPOSITORY"]?.split("/").at(-1);
+const configuredPagesBasePath =
+  process.env["GH_PAGES_BASE_PATH"] ??
+  (repositoryName && !repositoryName.endsWith(".github.io") ? `/${repositoryName}/` : "/");
+const pagesBasePath =
+  configuredPagesBasePath === "/"
+    ? "/"
+    : `/${configuredPagesBasePath.replace(/^\/+|\/+$/g, "")}/`;
+
 export default defineConfig({
+  ...(isGitHubPagesBuild ? { vite: { base: pagesBasePath } } : {}),
   tanstackStart: {
     // Redirect TanStack Start's bundled server entry to src/server.ts (our SSR error wrapper).
     // nitro/vite builds from this
@@ -15,7 +26,7 @@ export default defineConfig({
     // SPA shell and serves every route client-side; nitro's server packaging is
     // skipped because a static host runs no server. Leave unset for normal
     // Lovable hosting (SSR on Cloudflare) — untouched.
-    spa: process.env.GH_PAGES === "true" ? { enabled: true } : undefined,
+    ...(isGitHubPagesBuild ? { spa: { enabled: true } } : {}),
   },
-  nitro: process.env.GH_PAGES === "true" ? false : undefined,
+  ...(isGitHubPagesBuild ? { nitro: false } : {}),
 });

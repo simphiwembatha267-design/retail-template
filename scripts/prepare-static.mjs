@@ -5,7 +5,7 @@
 // falls back to 404.html for any unknown path, which is how client-side
 // routing handles deep links. TanStack Start's SPA shell is written as
 // _shell.html, so we copy it to both entry points and disable Jekyll.
-import { copyFileSync, existsSync, mkdirSync, writeFileSync } from "node:fs";
+import { copyFileSync, existsSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const candidates = [".output/public", "dist/client"];
