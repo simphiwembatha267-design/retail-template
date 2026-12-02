@@ -3,8 +3,7 @@ import { useEffect, useState } from "react";
 import { ArrowRight } from "lucide-react";
 import heroImage from "@/assets/hero-alone.jpg";
 const coverHero = { url: heroImage };
-const storeEditorial = { url: "" };
-import { products, categories, formatPrice } from "@/data/products";
+import { products} from "@/data/products";
 import { ProductCard } from "@/components/site/ProductCard";
 import { Reveal } from "@/components/site/Reveal";
 
@@ -161,3 +160,39 @@ function Home() {
           ))}
         </div>
       </Section>
+    </>
+  );
+}
+
+function Section({
+  eyebrow,
+  title,
+  href,
+  linkLabel,
+  children,
+}: {
+  eyebrow: string;
+  title: string;
+  href?: string;
+  linkLabel?: string;
+  children: React.ReactNode;
+}) {
+  return (
+    <section className="mx-auto max-w-[1600px] px-5 py-20 md:px-10 md:py-28">
+      <Reveal>
+        <div className="mb-12 grid grid-cols-[minmax(0,1fr)_auto] items-end gap-4">
+          <div className="min-w-0">
+            <p className="eyebrow">{eyebrow}</p>
+            <h2 className="display-xl mt-3 text-[clamp(1.9rem,5vw,3.75rem)]">{title}</h2>
+          </div>
+          {href && (
+            <Link to={href} className="link-underline shrink-0 pb-2 text-[11px] uppercase tracking-[0.2em]">
+              {linkLabel}
+            </Link>
+          )}
+        </div>
+      </Reveal>
+      {children}
+    </section>
+  );
+}
