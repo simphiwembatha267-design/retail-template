@@ -197,3 +197,4 @@ export const formatPrice = (v: number) =>
 
 export const WHATSAPP = "067 807 2044";
 export const WHATSAPP_LINK = "https://wa.me/0678072044";
+
