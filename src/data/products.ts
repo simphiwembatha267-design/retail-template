@@ -4,11 +4,17 @@ import heavyTalk from "@/assets/Heavy-Talk.jpg";
 import youVsYouBlackFront from "@/assets/YOUVSYOU-front(black).png";
 import youVsYouBlackBack from "@/assets/YOUVSYOU-back(black).png";
 import youVsYouBlackBoth from "@/assets/YOUVSYOU-front-back(black).png";
+import ChaosTheoryBlackFront from "@/assets/ChaosTheory-front(black).png";
+import ChaosTheoryBlackBack from "@/assets/ChaosTheory-back(black).png";
+import ChaosTheoryBlackBoth from "@/assets/ChaosTheory-front-back(black).png";
 
 // White Tee Assets
 import youVsYouWhiteFront from "@/assets/YOUVSYOU-front(white).png";
 import youVsYouWhiteBack from "@/assets/YOUVSYOU-back(white).png";
 import youVsYouWhiteBoth from "@/assets/YOUVSYOU-front-back(white).png";
+import ChaosTheoryWhiteFront from "@/assets/ChaosTheory-front(white).png";
+import ChaosTheoryWhiteBack from "@/assets/ChaosTheory-back(white).png";
+import ChaosTheoryWhiteBoth from "@/assets/ChaosTheory-front-back(white).png";
 
 // Reflections Tee Assets
 import reflectionsWhiteFront from "@/assets/Reflections-front(white).png";
@@ -106,32 +112,33 @@ export const products: Product[] = [
   },
   {
     id: "4",
-    slug: "monogram-cap",
-    name: "Monogram Cap",
-    price: 390,
-    category: "Headwear",
-    images: [logoCap.url, coverHero.url],
-    badge: "Low Stock",
-    sizes: ["One Size"],
-    stock: 4,
+    slug: "chaos-theory-tee-white",
+    name: "ChaosTheory Heavyweight Tee - White",
+    price: 490,
+    category: "Tees",
+    images: [ChaosTheoryWhiteFront, ChaosTheoryWhiteBack, ChaosTheoryWhiteBoth],
+    badge: "New",
+    sizes: ["S", "M", "L", "XL"],
+    stock: 42,
     description:
-      "White six-panel cap with the encircled A monogram embroidered in raised puff stitch.",
-    createdAt: 2,
-    sold: 320,
+      "Structured heavyweight cotton tee featuring front and back graphic prints with a clean boxy fit in white.",
+    createdAt: 5,
+    sold: 120,
   },
   {
     id: "5",
-    slug: "shadow-longsleeve",
-    name: "Shadow Long-Sleeve",
-    price: 790,
-    category: "Tracksuits",
-    images: [blackLongsleeveFront.url, blackLongsleeveBack.url],
+    slug: "chaos-theory-tee-black",
+    name: "ChaosTheory Heavyweight Tee - Black",
+    price: 490,
+    category: "Tees",
+    images: [ChaosTheoryBlackFront, ChaosTheoryBlackBack, ChaosTheoryBlackBoth],
+    badge: "New",
     sizes: ["S", "M", "L", "XL"],
-    stock: 21,
+    stock: 42,
     description:
-      "Black long-sleeve with the encircled A monogram and subtle white accents. A clean layer for any rotation.",
-    createdAt: 1,
-    sold: 140,
+      "Structured heavyweight cotton tee featuring front and back graphic prints with a clean boxy fit in black.",
+    createdAt: 5,
+    sold: 120,
   },
   {
     id: "6",
