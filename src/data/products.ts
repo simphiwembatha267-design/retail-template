@@ -133,7 +133,7 @@ export const products: Product[] = [
   
 ];
 
-export const categories = ["Tracksuits", "Tees", "Polos", "Headwear"] as const;
+export const categories = ["Tees"] as const;
 
 export const findProduct = (slug: string) => products.find((p) => p.slug === slug);
 
