@@ -26,6 +26,11 @@ import sweetclubWhiteFront from "@/assets/Sweetclub-front(white).png";
 import sweetclubWhiteBack from "@/assets/Sweetclub-back(white).png";
 import sweetclubWhiteBoth from "@/assets/Sweetclub-front-back(white).png";
 
+// Palmtrees Tee Assets
+import palmtreesWhiteFront from "@/assets/Palmtrees-front(white).png";
+import palmtreesWhiteBack from "@/assets/Palmtrees-back(white).png";
+import palmtreesWhiteBoth from "@/assets/Palmtrees-front-back(white).png";
+
 
 
 export type Product = {
@@ -142,6 +147,21 @@ export const products: Product[] = [
     price: 490,
     category: "Tees",
     images: [sweetclubWhiteFront, sweetclubWhiteBack, reflectionsWhiteBoth],
+    badge: "New",
+    sizes: ["S", "M", "L", "XL"],
+    stock: 42,
+    description:
+      "Structured heavyweight cotton tee featuring front and back graphic prints with a clean boxy fit in white.",
+    createdAt: 5,
+    sold: 120,
+  },
+{
+    id: "7",
+    slug: "palmtrees-tee-white",
+    name: "Palmtrees Heavyweight Tee - White",
+    price: 490,
+    category: "Tees",
+    images: [palmtreesWhiteFront, palmtreesWhiteBack, palmtreesWhiteBoth],
     badge: "New",
     sizes: ["S", "M", "L", "XL"],
     stock: 42,
