@@ -140,48 +140,7 @@ export const products: Product[] = [
     createdAt: 5,
     sold: 120,
   },
-  {
-    id: "6",
-    slug: "west-street-polo",
-    name: "Main Street Polo",
-    price: 520,
-    category: "Polos",
-    images: [greenPoloStreet.url, greenPoloFront.url],
-    badge: "New",
-    sizes: ["S", "M", "L", "XL", "2XL"],
-    stock: 33,
-    description:
-      "Green polo with the A.L.O.N.E shoulder tape, photographed on the street. Built for everyday wear.",
-    createdAt: 6,
-    sold: 95,
-  },
-  {
-    id: "7",
-    slug: "yaconsa-striped-polo",
-    name: "Yaconsa Striped Polo",
-    price: 650,
-    category: "Polos",
-    images: [coverHero.url, storeEditorial.url],
-    sizes: ["S", "M", "L", "XL"],
-    stock: 7,
-    description:
-      "Black-and-white striped polo with the encircled A monogram. A statement piece with classic collar detail.",
-    createdAt: 2,
-    sold: 76,
-  },
-  {
-    id: "8",
-    slug: "encircled-a-bucket-hat",
-    name: "Encircled A Bucket Hat",
-    price: 320,
-    category: "Headwear",
-    images: [blackLongsleeveBack.url, logoCap.url],
-    sizes: ["One Size"],
-    stock: 0,
-    description: "White bucket hat with A.L.O.N.E vertical branding. Lightweight cotton with a structured brim.",
-    createdAt: 1,
-    sold: 260,
-  },
+  
 ];
 
 export const categories = ["Tracksuits", "Tees", "Polos", "Headwear"] as const;
