@@ -21,6 +21,11 @@ import reflectionsWhiteFront from "@/assets/Reflections-front(white).png";
 import reflectionsWhiteBack from "@/assets/Reflections-back(white).png";
 import reflectionsWhiteBoth from "@/assets/Reflections-front-back(white).png";
 
+// Sweetclub Tee Assets
+import sweetclubWhiteFront from "@/assets/Sweetclub-front(white).png";
+import sweetclubWhiteBack from "@/assets/Sweetclub-back(white).png";
+import sweetclubWhiteBoth from "@/assets/Sweetclub-front-back(white).png";
+
 
 
 export type Product = {
@@ -127,6 +132,21 @@ export const products: Product[] = [
     stock: 42,
     description:
       "Structured heavyweight cotton tee featuring front and back graphic prints with a clean boxy fit in black.",
+    createdAt: 5,
+    sold: 120,
+  },
+{
+    id: "6",
+    slug: "sweetclub-tee-white",
+    name: "Sweetclub Heavyweight Tee - White",
+    price: 490,
+    category: "Tees",
+    images: [sweetclubWhiteFront, sweetclubWhiteBack, reflectionsWhiteBoth],
+    badge: "New",
+    sizes: ["S", "M", "L", "XL"],
+    stock: 42,
+    description:
+      "Structured heavyweight cotton tee featuring front and back graphic prints with a clean boxy fit in white.",
     createdAt: 5,
     sold: 120,
   },
