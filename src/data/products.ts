@@ -23,16 +23,6 @@ import reflectionsWhiteBoth from "@/assets/Reflections-front-back(white).png";
 
 
 
-const coverHero = { url: "" };
-const creamJersey = { url: "" };
-const blackLongsleeveFront = { url: "" };
-const blackLongsleeveBack = { url: "" };
-const storeEditorial = { url: "" };
-const blackTracksuit = { url: "" };
-const greenPoloFront = { url: "" };
-const greenPoloStreet = { url: "" };
-const logoCap = { url: "" };
-
 export type Product = {
   id: string;
   slug: string;
